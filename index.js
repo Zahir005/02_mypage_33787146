@@ -14,8 +14,9 @@ http.createServer(function(req, res) {
     <body>
       <h1>Welcome to My Page</h1>
       <h2>About Me</h2>
+      <h3>Who am I?</h3>
       <p>Hello! My name is Zahir Miah.</p>
-      <p>I’m a third year student and I am studying Computer Science. i have a passion for software engineering thats just yearning to be utilised, along side my love for computer science i have a deep rooted love for cars which stemmed from my family.</p>
+      <p>I am a third year student and I am studying Computer Science. i have a passion for software engineering thats just yearning to be utilised, along side my love for computer science i have a deep rooted love for cars which stemmed from my family.</p>
     </body>
     </html>
     `);
